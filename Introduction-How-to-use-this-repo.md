@@ -1,0 +1,1 @@
+# Disclaimer: This is not meant to be a comprehensive guide to pygame or even python. This is specifically meant to help within a beginner level programming class.
