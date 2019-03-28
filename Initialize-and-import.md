@@ -12,6 +12,7 @@ You can also do to avoid having to use the pygame library name and just py inste
 Use the method:
 
 `pygame.init()`
+
 Or if you imported pygame as py:
 
 `py.init()`
