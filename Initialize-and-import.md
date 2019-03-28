@@ -1,4 +1,5 @@
 **Importing the Library**
+
 Use the import functionality from local to reference the pygame library
 
 `import pygame
@@ -9,6 +10,7 @@ You can also do to avoid having to use the pygame library name and just py inste
 `import pygame as py`
 
 **Initialization**
+
 Use the method:
 
 `pygame.init()`
